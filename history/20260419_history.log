@@ -1,0 +1,277 @@
+[C:\Users\LENOVO\Desktop\test\mini_game\src\Scene\LevelScene\LevelScene.cpp: 36]
+[2026-0419 00:05:33.336] [[INFO]   ] LevelScene constructor called. Grid:
+3x4
+, Tile size:
+10x10
+, Seed: 3933483229
+[C:\Users\LENOVO\Desktop\test\mini_game\src\Scene\LevelScene\LevelScene.cpp: 199]
+[2026-0419 00:05:33.336] [[INFO]   ] Connecting 8 Rooms...
+[C:\Users\LENOVO\Desktop\test\mini_game\src\Scene\LevelScene\LevelScene.cpp: 51]
+[2026-0419 00:05:33.336] [[INFO]   ] LevelScene generation completed!
+[C:\Users\LENOVO\Desktop\test\mini_game\src\Scene\LevelScene\LevelScene.cpp: 57]
+[2026-0419 00:05:33.337] [[INFO]   ] Start print LevelScene!
+[C:\Users\LENOVO\Desktop\test\mini_game\src\Scene\LevelScene\LevelScene.cpp: 66]
+[2026-0419 00:05:33.353] [[INFO]   ] End of print!
+[C:\Users\LENOVO\Desktop\test\mini_game\src\Scene\LevelScene\LevelScene.cpp: 36]
+[2026-0419 00:12:44.678] [[INFO]   ] LevelScene constructor called. Grid:
+3x4
+, Tile size:
+10x10
+, Seed: 4169485485
+[C:\Users\LENOVO\Desktop\test\mini_game\src\Scene\LevelScene\LevelScene.cpp: 206]
+[2026-0419 00:12:44.679] [[INFO]   ] Connecting 4 Rooms...
+[C:\Users\LENOVO\Desktop\test\mini_game\src\Scene\LevelScene\LevelScene.cpp: 51]
+[2026-0419 00:12:44.679] [[INFO]   ] LevelScene generation completed!
+[C:\Users\LENOVO\Desktop\test\mini_game\src\Scene\LevelScene\LevelScene.cpp: 57]
+[2026-0419 00:12:44.679] [[INFO]   ] Start print LevelScene!
+[C:\Users\LENOVO\Desktop\test\mini_game\src\Scene\LevelScene\LevelScene.cpp: 66]
+[2026-0419 00:12:44.695] [[INFO]   ] ..R
+.R.
+R..
+..R
+End of print!
+[C:\Users\LENOVO\Desktop\test\mini_game\src\Scene\LevelScene\LevelScene.cpp: 36]
+[2026-0419 00:13:37.283] [[INFO]   ] LevelScene constructor called. Grid:
+3x4
+, Tile size:
+10x10
+, Seed: 3986484482
+[C:\Users\LENOVO\Desktop\test\mini_game\src\Scene\LevelScene\LevelScene.cpp: 206]
+[2026-0419 00:13:37.283] [[INFO]   ] Connecting 11 Rooms...
+[C:\Users\LENOVO\Desktop\test\mini_game\src\Scene\LevelScene\LevelScene.cpp: 51]
+[2026-0419 00:13:37.283] [[INFO]   ] LevelScene generation completed!
+[C:\Users\LENOVO\Desktop\test\mini_game\src\Scene\LevelScene\LevelScene.cpp: 57]
+[2026-0419 00:13:37.283] [[INFO]   ] Start print LevelScene!
+[C:\Users\LENOVO\Desktop\test\mini_game\src\Scene\LevelScene\LevelScene.cpp: 66]
+[2026-0419 00:13:37.299] [[INFO]   ] 
+.RR
+RRR
+RRR
+RRR
+End of print!
+[C:\Users\LENOVO\Desktop\test\mini_game\src\Scene\LevelScene\LevelScene.cpp: 36]
+[2026-0419 00:14:17.375] [[INFO]   ] LevelScene constructor called. Grid:
+3x4
+, Tile size:
+10x10
+, Seed: 3954611901
+[C:\Users\LENOVO\Desktop\test\mini_game\src\Scene\LevelScene\LevelScene.cpp: 206]
+[2026-0419 00:14:17.376] [[INFO]   ] Connecting 8 Rooms...
+[C:\Users\LENOVO\Desktop\test\mini_game\src\Scene\LevelScene\LevelScene.cpp: 51]
+[2026-0419 00:14:17.376] [[INFO]   ] LevelScene generation completed!
+[C:\Users\LENOVO\Desktop\test\mini_game\src\Scene\LevelScene\LevelScene.cpp: 57]
+[2026-0419 00:14:17.376] [[INFO]   ] Start print LevelScene!
+[C:\Users\LENOVO\Desktop\test\mini_game\src\Scene\LevelScene\LevelScene.cpp: 66]
+[2026-0419 00:14:17.392] [[INFO]   ] 
+R.R
+R..
+RRR
+RR.
+End of print!
+[C:\Users\LENOVO\Desktop\test\mini_game\src\Scene\LevelScene\LevelScene.cpp: 36]
+[2026-0419 00:22:00.437] [[INFO]   ] LevelScene constructor called. Grid:
+3x4
+, Tile size:
+10x10
+, Seed: 1645326682
+[C:\Users\LENOVO\Desktop\test\mini_game\src\Scene\LevelScene\LevelScene.cpp: 206]
+[2026-0419 00:22:00.437] [[INFO]   ] Connecting 5 Rooms...
+[C:\Users\LENOVO\Desktop\test\mini_game\src\Scene\LevelScene\LevelScene.cpp: 51]
+[2026-0419 00:22:00.437] [[INFO]   ] LevelScene generation completed!
+[C:\Users\LENOVO\Desktop\test\mini_game\src\Scene\LevelScene\LevelScene.cpp: 57]
+[2026-0419 00:22:00.437] [[INFO]   ] Start print LevelScene!
+[C:\Users\LENOVO\Desktop\test\mini_game\src\Scene\LevelScene\LevelScene.cpp: 66]
+[2026-0419 00:22:00.453] [[INFO]   ] 
+..R
+..R
+R..
+RR.
+End of print!
+[C:\Users\LENOVO\Desktop\test\mini_game\src\Scene\LevelScene\Room\Room.cpp: 60]
+[2026-0419 00:42:53.220] [[INFO]   ] 
+房间大小：
+      width:20
+      height:18
+随机种子：584609067
+[C:\Users\LENOVO\Desktop\test\mini_game\src\Scene\LevelScene\LevelScene.cpp: 36]
+[2026-0419 00:42:53.220] [[INFO]   ] LevelScene constructor called. Grid:
+3x4
+, Tile size:
+10x10
+, Seed: 1608296133
+[C:\Users\LENOVO\Desktop\test\mini_game\src\Scene\LevelScene\LevelScene.cpp: 206]
+[2026-0419 00:42:53.220] [[INFO]   ] Connecting 7 Rooms...
+[C:\Users\LENOVO\Desktop\test\mini_game\src\Scene\LevelScene\LevelScene.cpp: 51]
+[2026-0419 00:42:53.221] [[INFO]   ] LevelScene generation completed!
+[C:\Users\LENOVO\Desktop\test\mini_game\src\Scene\LevelScene\LevelScene.cpp: 57]
+[2026-0419 00:42:53.221] [[INFO]   ] Start print LevelScene!
+[C:\Users\LENOVO\Desktop\test\mini_game\src\Scene\LevelScene\LevelScene.cpp: 66]
+[2026-0419 00:42:53.236] [[INFO]   ] 
+.R.
+RR.
+.R.
+RRR
+End of print!
+[C:\Users\LENOVO\Desktop\test\mini_game\src\Scene\LevelScene\Room\Room.cpp: 60]
+[2026-0419 00:43:43.643] [[INFO]   ] 
+房间大小：
+      width:20
+      height:18
+随机种子：4101638790
+[C:\Users\LENOVO\Desktop\test\mini_game\src\Scene\LevelScene\LevelScene.cpp: 36]
+[2026-0419 00:43:43.643] [[INFO]   ] LevelScene constructor called. Grid:
+3x4
+, Tile size:
+10x10
+, Seed: 2892122452
+[C:\Users\LENOVO\Desktop\test\mini_game\src\Scene\LevelScene\LevelScene.cpp: 206]
+[2026-0419 00:43:43.643] [[INFO]   ] Connecting 5 Rooms...
+[C:\Users\LENOVO\Desktop\test\mini_game\src\Scene\LevelScene\LevelScene.cpp: 51]
+[2026-0419 00:43:43.643] [[INFO]   ] LevelScene generation completed!
+[C:\Users\LENOVO\Desktop\test\mini_game\src\Scene\LevelScene\LevelScene.cpp: 57]
+[2026-0419 00:43:43.644] [[INFO]   ] Start print LevelScene!
+[C:\Users\LENOVO\Desktop\test\mini_game\src\Scene\LevelScene\LevelScene.cpp: 66]
+[2026-0419 00:43:43.659] [[INFO]   ] 
+.RR
+.R.
+R..
+.R.
+End of print!
+[C:\Users\LENOVO\Desktop\test\mini_game\src\Scene\LevelScene\Room\Room.cpp: 60]
+[2026-0419 00:52:40.173] [[INFO]   ] 
+房间大小：
+      width:20
+      height:18
+随机种子：1836212282
+[C:\Users\LENOVO\Desktop\test\mini_game\src\Scene\LevelScene\LevelScene.cpp: 36]
+[2026-0419 00:52:40.173] [[INFO]   ] LevelScene constructor called. Grid:
+3x4
+, Tile size:
+10x10
+, Seed: 1156835302
+[C:\Users\LENOVO\Desktop\test\mini_game\src\Scene\LevelScene\LevelScene.cpp: 206]
+[2026-0419 00:52:40.173] [[INFO]   ] Connecting 9 Rooms...
+[C:\Users\LENOVO\Desktop\test\mini_game\src\Scene\LevelScene\LevelScene.cpp: 51]
+[2026-0419 00:52:40.174] [[INFO]   ] LevelScene generation completed!
+[C:\Users\LENOVO\Desktop\test\mini_game\src\Scene\LevelScene\LevelScene.cpp: 57]
+[2026-0419 00:52:40.174] [[INFO]   ] Start print LevelScene!
+[C:\Users\LENOVO\Desktop\test\mini_game\src\Scene\LevelScene\LevelScene.cpp: 66]
+[2026-0419 00:52:40.191] [[INFO]   ] 
+RRR
+R..
+RR.
+RRR
+End of print!
+[C:\Users\LENOVO\Desktop\test\mini_game\src\Scene\LevelScene\Room\Room.cpp: 59]
+[2026-0419 01:01:34.883] [[INFO]   ] 
+房间大小：
+      width:20
+      height:18
+随机种子：2374145512
+[C:\Users\LENOVO\Desktop\test\mini_game\src\Scene\LevelScene\LevelScene.cpp: 36]
+[2026-0419 01:01:34.883] [[INFO]   ] LevelScene constructor called. Grid:
+3x4
+, Tile size:
+10x10
+, Seed: 205511823
+[C:\Users\LENOVO\Desktop\test\mini_game\src\Scene\LevelScene\LevelScene.cpp: 206]
+[2026-0419 01:01:34.883] [[INFO]   ] Connecting 8 Rooms...
+[C:\Users\LENOVO\Desktop\test\mini_game\src\Scene\LevelScene\LevelScene.cpp: 51]
+[2026-0419 01:01:34.883] [[INFO]   ] LevelScene generation completed!
+[C:\Users\LENOVO\Desktop\test\mini_game\src\Scene\LevelScene\LevelScene.cpp: 57]
+[2026-0419 01:01:34.884] [[INFO]   ] Start print LevelScene!
+[C:\Users\LENOVO\Desktop\test\mini_game\src\Scene\LevelScene\LevelScene.cpp: 66]
+[2026-0419 01:01:34.900] [[INFO]   ] 
+..R
+RR.
+RRR
+.RR
+End of print!
+[C:\Users\LENOVO\Desktop\test\mini_game\src\Scene\LevelScene\Room\Room.cpp: 59]
+[2026-0419 01:17:20.820] [[INFO]   ] 
+房间大小：
+      width:20
+      height:18
+随机种子：201545566
+[C:\Users\LENOVO\Desktop\test\mini_game\src\Scene\LevelScene\LevelScene.cpp: 36]
+[2026-0419 01:17:20.820] [[INFO]   ] LevelScene constructor called. Grid:
+3x4
+, Tile size:
+14x14
+, Seed: 1100996776
+[C:\Users\LENOVO\Desktop\test\mini_game\src\Scene\LevelScene\LevelScene.cpp: 206]
+[2026-0419 01:17:20.820] [[INFO]   ] Connecting 6 Rooms...
+[C:\Users\LENOVO\Desktop\test\mini_game\src\Scene\LevelScene\LevelScene.cpp: 51]
+[2026-0419 01:17:20.821] [[INFO]   ] LevelScene generation completed!
+[C:\Users\LENOVO\Desktop\test\mini_game\src\Scene\LevelScene\LevelScene.cpp: 57]
+[2026-0419 01:17:20.821] [[INFO]   ] Start print LevelScene!
+[C:\Users\LENOVO\Desktop\test\mini_game\src\Scene\LevelScene\LevelScene.cpp: 66]
+[2026-0419 01:17:20.850] [[INFO]   ] 
+.R.
+RR.
+R.R
+..R
+End of print!
+[C:\Users\LENOVO\Desktop\test\mini_game\src\Scene\LevelScene\Room\Room.cpp: 59]
+[2026-0419 01:28:53.598] [[INFO]   ] 
+房间大小：
+      width:20
+      height:18
+随机种子：226823092
+[C:\Users\LENOVO\Desktop\test\mini_game\src\Scene\LevelScene\LevelScene.cpp: 36]
+[2026-0419 01:28:53.598] [[INFO]   ] LevelScene constructor called. Grid:
+3x4
+, Tile size:
+14x14
+, Seed: 3286148587
+[C:\Users\LENOVO\Desktop\test\mini_game\src\Scene\LevelScene\LevelScene.cpp: 206]
+[2026-0419 01:28:53.599] [[INFO]   ] Connecting 7 Rooms...
+[C:\Users\LENOVO\Desktop\test\mini_game\src\Scene\LevelScene\LevelScene.cpp: 51]
+[2026-0419 01:28:53.599] [[INFO]   ] LevelScene generation completed!
+[C:\Users\LENOVO\Desktop\test\mini_game\src\Scene\LevelScene\LevelScene.cpp: 57]
+[2026-0419 01:28:53.599] [[INFO]   ] Start print LevelScene!
+[C:\Users\LENOVO\Desktop\test\mini_game\src\Scene\LevelScene\LevelScene.cpp: 66]
+[2026-0419 01:28:53.630] [[INFO]   ] 
+RR.
+R.R
+..R
+.RR
+End of print!
+[C:\Users\LENOVO\Desktop\test\mini_game\src\Scene\LevelScene\LevelScene.cpp: 36]
+[2026-0419 01:29:09.773] [[INFO]   ] LevelScene constructor called. Grid:
+3x4
+, Tile size:
+14x14
+, Seed: 2530246373
+[C:\Users\LENOVO\Desktop\test\mini_game\src\Scene\LevelScene\LevelScene.cpp: 206]
+[2026-0419 01:29:09.774] [[INFO]   ] Connecting 6 Rooms...
+[C:\Users\LENOVO\Desktop\test\mini_game\src\Scene\LevelScene\LevelScene.cpp: 51]
+[2026-0419 01:29:09.774] [[INFO]   ] LevelScene generation completed!
+[C:\Users\LENOVO\Desktop\test\mini_game\src\Scene\LevelScene\LevelScene.cpp: 57]
+[2026-0419 01:29:09.774] [[INFO]   ] Start print LevelScene!
+[C:\Users\LENOVO\Desktop\test\mini_game\src\Scene\LevelScene\LevelScene.cpp: 66]
+[2026-0419 01:29:09.804] [[INFO]   ] 
+R.R
+R..
+.RR
+R..
+End of print!
+[C:\Users\LENOVO\Desktop\test\mini_game\src\Scene\LevelScene\LevelScene.cpp: 36]
+[2026-0419 01:35:07.339] [[INFO]   ] LevelScene constructor called. Grid:
+3x4
+, Tile size:
+14x14
+, Seed: 1233694852
+[C:\Users\LENOVO\Desktop\test\mini_game\src\Scene\LevelScene\LevelScene.cpp: 206]
+[2026-0419 01:35:07.339] [[INFO]   ] Connecting 9 Rooms...
+[C:\Users\LENOVO\Desktop\test\mini_game\src\Scene\LevelScene\LevelScene.cpp: 51]
+[2026-0419 01:35:07.339] [[INFO]   ] LevelScene generation completed!
+[C:\Users\LENOVO\Desktop\test\mini_game\src\Scene\LevelScene\LevelScene.cpp: 57]
+[2026-0419 01:35:07.339] [[INFO]   ] Start print LevelScene!
+[C:\Users\LENOVO\Desktop\test\mini_game\src\Scene\LevelScene\LevelScene.cpp: 66]
+[2026-0419 01:35:07.371] [[INFO]   ] 
+.R.
+RRR
+RRR
+.RR
+End of print!

@@ -1,0 +1,26 @@
+[
+{
+  "directory": "C:/Users/LENOVO/Desktop/test/mini_game/build",
+  "command": "D:\\programming\\old-gcc\\mingw64\\bin\\g++.exe  @CMakeFiles/mini_game.dir/includes_CXX.rsp  -static-libgcc -static-libstdc++ -std=gnu++20 -o CMakeFiles\\mini_game.dir\\main.cpp.obj -c C:\\Users\\LENOVO\\Desktop\\test\\mini_game\\main.cpp",
+  "file": "C:/Users/LENOVO/Desktop/test/mini_game/main.cpp",
+  "output": "CMakeFiles/mini_game.dir/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/LENOVO/Desktop/test/mini_game/build",
+  "command": "D:\\programming\\old-gcc\\mingw64\\bin\\g++.exe  @CMakeFiles/mini_game.dir/includes_CXX.rsp  -static-libgcc -static-libstdc++ -std=gnu++20 -o CMakeFiles\\mini_game.dir\\src\\Scene\\LevelScene\\LevelScene.cpp.obj -c C:\\Users\\LENOVO\\Desktop\\test\\mini_game\\src\\Scene\\LevelScene\\LevelScene.cpp",
+  "file": "C:/Users/LENOVO/Desktop/test/mini_game/src/Scene/LevelScene/LevelScene.cpp",
+  "output": "CMakeFiles/mini_game.dir/src/Scene/LevelScene/LevelScene.cpp.obj"
+},
+{
+  "directory": "C:/Users/LENOVO/Desktop/test/mini_game/build",
+  "command": "D:\\programming\\old-gcc\\mingw64\\bin\\g++.exe  @CMakeFiles/mini_game.dir/includes_CXX.rsp  -static-libgcc -static-libstdc++ -std=gnu++20 -o CMakeFiles\\mini_game.dir\\src\\Scene\\LevelScene\\Room\\Room.cpp.obj -c C:\\Users\\LENOVO\\Desktop\\test\\mini_game\\src\\Scene\\LevelScene\\Room\\Room.cpp",
+  "file": "C:/Users/LENOVO/Desktop/test/mini_game/src/Scene/LevelScene/Room/Room.cpp",
+  "output": "CMakeFiles/mini_game.dir/src/Scene/LevelScene/Room/Room.cpp.obj"
+},
+{
+  "directory": "C:/Users/LENOVO/Desktop/test/mini_game/build",
+  "command": "D:\\programming\\old-gcc\\mingw64\\bin\\g++.exe  @CMakeFiles/mini_game.dir/includes_CXX.rsp  -static-libgcc -static-libstdc++ -std=gnu++20 -o CMakeFiles\\mini_game.dir\\src\\Utils\\Logger\\Logger.cpp.obj -c C:\\Users\\LENOVO\\Desktop\\test\\mini_game\\src\\Utils\\Logger\\Logger.cpp",
+  "file": "C:/Users/LENOVO/Desktop/test/mini_game/src/Utils/Logger/Logger.cpp",
+  "output": "CMakeFiles/mini_game.dir/src/Utils/Logger/Logger.cpp.obj"
+}
+]

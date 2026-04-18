@@ -1,0 +1,1 @@
+ "D:/programming/Plugins/Libs/glfw3.4win64/lib-mingw-w64/libglfw3.a" D:/programming/term/MSYS2/mingw64//lib/libskia.dll.a -lopengl32 -lgdi32 -luser32 -lshell32 -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 

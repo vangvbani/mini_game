@@ -1,0 +1,3 @@
+D:\programming\old-gcc\mingw64\bin\cmake.exe -E rm -f CMakeFiles\mini_game.dir/objects.a
+D:\programming\old-gcc\mingw64\bin\ar.exe qc CMakeFiles\mini_game.dir/objects.a @CMakeFiles\mini_game.dir\objects1.rsp
+D:\programming\old-gcc\mingw64\bin\g++.exe  -static-libgcc -static-libstdc++ -Wl,--whole-archive CMakeFiles\mini_game.dir/objects.a -Wl,--no-whole-archive -o mini_game.exe -Wl,--out-implib,libmini_game.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\mini_game.dir\linkLibs.rsp

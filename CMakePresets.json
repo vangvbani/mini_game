@@ -1,0 +1,11 @@
+{
+	"version": 3,
+	"configurePresets":[
+		{
+			"name": "mingw",
+			"generator": "MinGW Makefiles",
+			"binaryDir": "${sourceDir}/build",
+			"toolchainFile": "D:/programming/cmake-config/mingw-gcc.cmake"
+		}
+	]
+}

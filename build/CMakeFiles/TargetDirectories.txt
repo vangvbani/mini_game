@@ -1,0 +1,3 @@
+C:/Users/LENOVO/Desktop/test/mini_game/build/CMakeFiles/mini_game.dir
+C:/Users/LENOVO/Desktop/test/mini_game/build/CMakeFiles/edit_cache.dir
+C:/Users/LENOVO/Desktop/test/mini_game/build/CMakeFiles/rebuild_cache.dir
